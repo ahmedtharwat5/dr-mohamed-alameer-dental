@@ -1,0 +1,13 @@
+حط صور العيادة هنا 👈
+
+أمثلة:
+- صورة الدكتور:         public/images/doctor.jpg
+- صورة قبل الأولى:      public/images/before-1.jpg
+- صورة بعد الأولى:      public/images/after-1.jpg
+
+بعد ما تحط الصورة، افتح ملف:
+  src/data/clinicData.js
+واكتب اسم الملف في المكان المناسب، مثلاً:
+  before: '/images/before-1.jpg'
+
+ملاحظة: استخدم صور حقيقية وبإذن المرضى، ويفضّل تكون الصور خفيفة (jpg أو webp).

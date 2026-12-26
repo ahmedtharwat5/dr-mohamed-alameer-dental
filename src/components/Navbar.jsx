@@ -2,7 +2,7 @@ import React, { useState } from 'react'
 import { Menu, X } from 'lucide-react'
 import { clinicData } from '../data/clinicData.js'
 import { getWhatsAppUrl } from '../utils/helpers.js'
-import { SmartLink, ToothLogo, Value } from './ui.jsx'
+import { SmartLink, ToothLogo } from './ui.jsx'
 import ThemeToggle from './ThemeToggle.jsx'
 
 const sections = ['#about', '#services', '#why-us', '#before-after', '#testimonials', '#faq', '#booking', '#contact']
@@ -23,9 +23,6 @@ export default function Navbar() {
           <span className="min-w-0">
             <span className="block truncate text-base font-extrabold text-navy dark:text-[#e0e9fa] sm:text-lg">
               {clinic.doctorName}
-            </span>
-            <span className="block max-w-[210px] truncate text-[11px] text-slate-500 dark:text-slate-400">
-              <Value>{clinic.specialty}</Value>
             </span>
           </span>
         </a>
